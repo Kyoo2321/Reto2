@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runner.TestRunner" time="19.044" tests="1" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runner.TestRunner" time="19.932" tests="1" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="419"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Workspace\jdk-17\bin"/>
-    <property name="sun.java.command" value="C:\Users\fiore\AppData\Local\Temp\surefire4598600898439949710\surefirebooter-20260220170321564_3.jar C:\Users\fiore\AppData\Local\Temp\surefire4598600898439949710 2026-02-20T17-03-21_421-jvmRun1 surefire-20260220170321564_1tmp surefire_0-20260220170321564_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\fiore\AppData\Local\Temp\surefire11943716778521112477\surefirebooter-20260220171754790_3.jar C:\Users\fiore\AppData\Local\Temp\surefire11943716778521112477 2026-02-20T17-17-54_629-jvmRun1 surefire-20260220171754790_1tmp surefire_0-20260220171754790_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\fiore\Desktop\SOAINT\Reto2\target\test-classes;C:\Users\fiore\Desktop\SOAINT\Reto2\target\classes;C:\Users\fiore\.m2\repository\com\intuit\karate\karate-junit5\1.4.1\karate-junit5-1.4.1.jar;C:\Users\fiore\.m2\repository\com\intuit\karate\karate-core\1.4.1\karate-core-1.4.1.jar;C:\Users\fiore\.m2\repository\org\graalvm\js\js-scriptengine\22.3.3\js-scriptengine-22.3.3.jar;C:\Users\fiore\.m2\repository\org\graalvm\sdk\graal-sdk\22.3.3\graal-sdk-22.3.3.jar;C:\Users\fiore\.m2\repository\org\graalvm\js\js\22.3.3\js-22.3.3.jar;C:\Users\fiore\.m2\repository\org\graalvm\regex\regex\22.3.3\regex-22.3.3.jar;C:\Users\fiore\.m2\repository\org\graalvm\truffle\truffle-api\22.3.3\truffle-api-22.3.3.jar;C:\Users\fiore\.m2\repository\com\ibm\icu\icu4j\71.1\icu4j-71.1.jar;C:\Users\fiore\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\fiore\.m2\repository\ognl\ognl\3.3.4\ognl-3.3.4.jar;C:\Users\fiore\.m2\repository\org\javassist\javassist\3.29.0-GA\javassist-3.29.0-GA.jar;C:\Users\fiore\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\fiore\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\fiore\.m2\repository\org\slf4j\slf4j-api\2.0.7\slf4j-api-2.0.7.jar;C:\Users\fiore\.m2\repository\com\linecorp\armeria\armeria\1.25.2\armeria-1.25.2.jar;C:\Users\fiore\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\fiore\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\fiore\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\fiore\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.2\jackson-datatype-jdk8-2.15.2.jar;C:\Users\fiore\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.2\jackson-datatype-jsr310-2.15.2.jar;C:\Users\fiore\.m2\repository\io\micrometer\micrometer-core\1.11.3\micrometer-core-1.11.3.jar;C:\Users\fiore\.m2\repository\io\micrometer\micrometer-commons\1.11.3\micrometer-commons-1.11.3.jar;C:\Users\fiore\.m2\repository\io\micrometer\micrometer-observation\1.11.3\micrometer-observation-1.11.3.jar;C:\Users\fiore\.m2\repository\org\hdrhistogram\HdrHistogram\2.1.12\HdrHistogram-2.1.12.jar;C:\Users\fiore\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport\4.1.96.Final\netty-transport-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-common\4.1.96.Final\netty-common-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-buffer\4.1.96.Final\netty-buffer-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-resolver\4.1.96.Final\netty-resolver-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-codec-haproxy\4.1.96.Final\netty-codec-haproxy-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-codec\4.1.96.Final\netty-codec-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-codec-http2\4.1.96.Final\netty-codec-http2-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-handler\4.1.96.Final\netty-handler-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-codec-http\4.1.96.Final\netty-codec-http-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-resolver-dns\4.1.96.Final\netty-resolver-dns-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-codec-dns\4.1.96.Final\netty-codec-dns-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\fiore\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\fiore\.m2\repository\io\netty\netty-handler-proxy\4.1.96.Final\netty-handler-proxy-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-codec-socks\4.1.96.Final\netty-codec-socks-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.96.Final\netty-transport-native-unix-common-4.1.96.Final-linux-x86_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-native-epoll\4.1.96.Final\netty-transport-native-epoll-4.1.96.Final-linux-x86_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.96.Final\netty-transport-native-unix-common-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.96.Final\netty-transport-classes-epoll-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.96.Final\netty-transport-native-unix-common-4.1.96.Final-linux-aarch_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-native-epoll\4.1.96.Final\netty-transport-native-epoll-4.1.96.Final-linux-aarch_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.96.Final\netty-transport-native-unix-common-4.1.96.Final-osx-x86_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.96.Final\netty-transport-native-kqueue-4.1.96.Final-osx-x86_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-classes-kqueue\4.1.96.Final\netty-transport-classes-kqueue-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.96.Final\netty-resolver-dns-native-macos-4.1.96.Final-osx-x86_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.96.Final\netty-resolver-dns-classes-macos-4.1.96.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.96.Final\netty-transport-native-unix-common-4.1.96.Final-osx-aarch_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.96.Final\netty-transport-native-kqueue-4.1.96.Final-osx-aarch_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.96.Final\netty-resolver-dns-native-macos-4.1.96.Final-osx-aarch_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.61.Final\netty-tcnative-boringssl-static-2.0.61.Final-linux-x86_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-tcnative-classes\2.0.61.Final\netty-tcnative-classes-2.0.61.Final.jar;C:\Users\fiore\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.61.Final\netty-tcnative-boringssl-static-2.0.61.Final-linux-aarch_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.61.Final\netty-tcnative-boringssl-static-2.0.61.Final-osx-x86_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.61.Final\netty-tcnative-boringssl-static-2.0.61.Final-osx-aarch_64.jar;C:\Users\fiore\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.61.Final\netty-tcnative-boringssl-static-2.0.61.Final-windows-x86_64.jar;C:\Users\fiore\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.12.0\brotli4j-1.12.0.jar;C:\Users\fiore\.m2\repository\com\aayushatharva\brotli4j\service\1.12.0\service-1.12.0.jar;C:\Users\fiore\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.12.0\native-windows-x86_64-1.12.0.jar;C:\Users\fiore\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\fiore\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\fiore\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\fiore\.m2\repository\ch\qos\logback\logback-classic\1.4.11\logback-classic-1.4.11.jar;C:\Users\fiore\.m2\repository\ch\qos\logback\logback-core\1.4.11\logback-core-1.4.11.jar;C:\Users\fiore\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.9\jcl-over-slf4j-2.0.9.jar;C:\Users\fiore\.m2\repository\org\antlr\antlr4-runtime\4.11.1\antlr4-runtime-4.11.1.jar;C:\Users\fiore\.m2\repository\com\jayway\jsonpath\json-path\2.8.0\json-path-2.8.0.jar;C:\Users\fiore\.m2\repository\net\minidev\json-smart\2.4.10\json-smart-2.4.10.jar;C:\Users\fiore\.m2\repository\net\minidev\accessors-smart\2.4.9\accessors-smart-2.4.9.jar;C:\Users\fiore\.m2\repository\org\ow2\asm\asm\9.3\asm-9.3.jar;C:\Users\fiore\.m2\repository\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar;C:\Users\fiore\.m2\repository\de\siegmar\fastcsv\2.2.1\fastcsv-2.2.1.jar;C:\Users\fiore\.m2\repository\info\picocli\picocli\4.7.1\picocli-4.7.1.jar;C:\Users\fiore\.m2\repository\io\github\classgraph\classgraph\4.8.160\classgraph-4.8.160.jar;C:\Users\fiore\.m2\repository\io\github\t12y\resemble\1.0.2\resemble-1.0.2.jar;C:\Users\fiore\.m2\repository\io\github\t12y\ssim\1.0.0\ssim-1.0.0.jar;C:\Users\fiore\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.3\junit-jupiter-api-5.9.3.jar;C:\Users\fiore\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\fiore\.m2\repository\org\junit\platform\junit-platform-commons\1.9.3\junit-platform-commons-1.9.3.jar;C:\Users\fiore\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\fiore\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.3\junit-jupiter-engine-5.9.3.jar;C:\Users\fiore\.m2\repository\org\junit\platform\junit-platform-engine\1.9.3\junit-platform-engine-1.9.3.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\fiore\AppData\Local\Temp\surefire4598600898439949710\surefirebooter-20260220170321564_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\fiore\AppData\Local\Temp\surefire11943716778521112477\surefirebooter-20260220171754790_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
@@ -56,11 +56,10 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="testParallel" classname="runner.TestRunner" time="19.031">
-    <system-out><![CDATA[17:03:22.987 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
-17:03:22.993 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1771625002990
-17:03:23.890 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:24.165 [main] DEBUG com.intuit.karate - request:
+  <testcase name="testParallel" classname="runner.TestRunner" time="19.921">
+    <system-out><![CDATA[17:17:56.230 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:17:57.164 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:17:57.441 [main] DEBUG com.intuit.karate - request:
 1 > GET https://serverest.dev/usuarios
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
@@ -68,7 +67,7 @@
 1 > Accept-Encoding: gzip,deflate
 
 
-17:03:24.931 [main] DEBUG com.intuit.karate - response time in milliseconds: 759
+17:17:58.284 [main] DEBUG com.intuit.karate - response time in milliseconds: 843
 1 < 200
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -78,12 +77,12 @@
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: bb616e3cd6fd96a8707d19f60ecbb28f;o=1
-1 < date: Fri, 20 Feb 2026 22:03:24 GMT
+1 < x-cloud-trace-context: a6bf039e3399386ec59d374d9e4190e9;o=1
+1 < date: Fri, 20 Feb 2026 22:17:58 GMT
 1 < server: Google Frontend
-1 < Content-Length: 1521
+1 < Content-Length: 3027
 {
-    "quantidade": 7,
+    "quantidade": 14,
     "usuarios": [
         {
             "nome": "Fulano da Silva",
@@ -91,6 +90,34 @@
             "password": "teste",
             "administrador": "true",
             "_id": "0uxuPY0cbmQhpEz1"
+        },
+        {
+            "nome": "Enilser Globant",
+            "email": "email1771625550185@globant.com.pe",
+            "password": "password",
+            "administrador": "true",
+            "_id": "CqzSmSH8JgxGcmGS"
+        },
+        {
+            "nome": "User 12450",
+            "email": "user87075@test.com",
+            "password": "$5zv80)#t$",
+            "administrador": "false",
+            "_id": "KvUBQFtEAdieWTZo"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano13456@qa.com.br",
+            "password": "123",
+            "administrador": "true",
+            "_id": "PMBPQTycOJDiwhEu"
+        },
+        {
+            "nome": "User 35088",
+            "email": "user27024@test.com",
+            "password": "@(ziDe(&6n",
+            "administrador": "true",
+            "_id": "U92KuwBcrvBDYRhh"
         },
         {
             "nome": "User 99809",
@@ -114,6 +141,13 @@
             "_id": "XdGxX10Lf5UMcTOd"
         },
         {
+            "nome": "Changue Name",
+            "email": "changueemail@globant.com.pe",
+            "password": "password",
+            "administrador": "true",
+            "_id": "f4gxCOJaYh0GXjlJ"
+        },
+        {
             "nome": "User 7292",
             "email": "user64897@test.com",
             "password": "OIB8x7YZMj",
@@ -128,6 +162,20 @@
             "_id": "gFRjCcx4VJNexrMq"
         },
         {
+            "nome": "Daniel Casas",
+            "email": "beltrano@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "m2thyZ3UffiEzqN3"
+        },
+        {
+            "nome": "User 31309",
+            "email": "user36408@test.com",
+            "password": "8m6olanxx@",
+            "administrador": "true",
+            "_id": "nqorRrESlARS7sAA"
+        },
+        {
             "nome": "User 91017",
             "email": "user18495@test.com",
             "password": "b!$ZgF3zB&",
@@ -137,8 +185,8 @@
     ]
 }
 
-17:03:25.022 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:25.029 [main] DEBUG com.intuit.karate - request:
+17:17:58.362 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:17:58.367 [main] DEBUG com.intuit.karate - request:
 1 > GET https://serverest.dev/usuarioss
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
@@ -146,7 +194,7 @@
 1 > Accept-Encoding: gzip,deflate
 
 
-17:03:25.628 [main] DEBUG com.intuit.karate - response time in milliseconds: 596
+17:17:58.925 [main] DEBUG com.intuit.karate - response time in milliseconds: 557
 1 < 405
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -156,8 +204,8 @@
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 2cd3006e30caec67ba070b6b7483fc4c
-1 < date: Fri, 20 Feb 2026 22:03:25 GMT
+1 < x-cloud-trace-context: ef4ba5bed1d763f7b91fa01407d46ff3
+1 < date: Fri, 20 Feb 2026 22:17:58 GMT
 1 < server: Google Frontend
 1 < Content-Length: 147
 {
@@ -166,12 +214,12 @@
 
 ---------------------------------------------------------
 feature: classpath:api/users/01_listar_usuarios.feature
-scenarios:  2 | passed:  2 | failed:  0 | time: 1.7026
+scenarios:  2 | passed:  2 | failed:  0 | time: 1.7304
 ---------------------------------------------------------
 
-17:03:26.202 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 5 (0 remaining) classpath:api/users/01_listar_usuarios.feature
-17:03:26.211 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:26.305 [main] DEBUG com.intuit.karate - request:
+17:17:59.470 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 5 (0 remaining) classpath:api/users/01_listar_usuarios.feature
+17:17:59.479 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:17:59.576 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 97
@@ -179,9 +227,9 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 1.7026
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 31309","email":"user36408@test.com","password":"8m6olanxx@","administrador":"true"}
+{"nome":"User 34112","email":"user32935@test.com","password":"bEduHptrgB","administrador":"true"}
 
-17:03:26.958 [main] DEBUG com.intuit.karate - response time in milliseconds: 649
+17:18:00.212 [main] DEBUG com.intuit.karate - response time in milliseconds: 636
 1 < 201
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -191,17 +239,17 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 1.7026
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 76ac535a52a548b08c06839044153752
-1 < date: Fri, 20 Feb 2026 22:03:26 GMT
+1 < x-cloud-trace-context: cfab8fed9797e205ae8b62b28474a3ef
+1 < date: Fri, 20 Feb 2026 22:18:00 GMT
 1 < server: Google Frontend
 1 < Content-Length: 82
 {
     "message": "Cadastro realizado com sucesso",
-    "_id": "nqorRrESlARS7sAA"
+    "_id": "j6GIUOJIJJXigXQu"
 }
 
-17:03:26.977 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:26.989 [main] DEBUG com.intuit.karate - request:
+17:18:00.245 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:18:00.256 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 79
@@ -209,9 +257,9 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 1.7026
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 7571","email":"","password":"xnfxp00un!","administrador":"false"}
+{"nome":"User 83177","email":"","password":"*4QSW&g&4&","administrador":"true"}
 
-17:03:27.569 [main] DEBUG com.intuit.karate - response time in milliseconds: 580
+17:18:00.941 [main] DEBUG com.intuit.karate - response time in milliseconds: 680
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -221,16 +269,16 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 1.7026
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: def12b84ae584f2c128c3e8d13840371
-1 < date: Fri, 20 Feb 2026 22:03:27 GMT
+1 < x-cloud-trace-context: c650cc6fc45580f32d5a258ac9afc925
+1 < date: Fri, 20 Feb 2026 22:18:00 GMT
 1 < server: Google Frontend
 1 < Content-Length: 50
 {
     "email": "email não pode ficar em branco"
 }
 
-17:03:27.589 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:27.598 [main] DEBUG com.intuit.karate - request:
+17:18:00.952 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:18:00.976 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 87
@@ -238,9 +286,9 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 1.7026
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"","email":"user66658@test.com","password":"HWspp1#$15","administrador":"true"}
+{"nome":"","email":"user29091@test.com","password":"qXIrBstZt&","administrador":"true"}
 
-17:03:28.186 [main] DEBUG com.intuit.karate - response time in milliseconds: 585
+17:18:01.549 [main] DEBUG com.intuit.karate - response time in milliseconds: 573
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -250,16 +298,16 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 1.7026
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: a92d9dc7022cba32aac99f3e460e1a40
-1 < date: Fri, 20 Feb 2026 22:03:28 GMT
+1 < x-cloud-trace-context: cc48724f1f5760708d9561b5bb2927d7
+1 < date: Fri, 20 Feb 2026 22:18:01 GMT
 1 < server: Google Frontend
 1 < Content-Length: 48
 {
     "nome": "nome não pode ficar em branco"
 }
 
-17:03:28.205 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:28.215 [main] DEBUG com.intuit.karate - request:
+17:18:01.575 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:18:01.581 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 91
@@ -267,9 +315,9 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 1.7026
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 68473","email":"User2123.com","password":"&vnaPTtoIv","administrador":"true"}
+{"nome":"User 14622","email":"User2123.com","password":"h4rkNrjZQ*","administrador":"true"}
 
-17:03:28.739 [main] DEBUG com.intuit.karate - response time in milliseconds: 521
+17:18:03.086 [main] DEBUG com.intuit.karate - response time in milliseconds: 1505
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -279,8 +327,8 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 1.7026
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: c5cd2e2e1e55dc3f7b6d96f3a163ef8d
-1 < date: Fri, 20 Feb 2026 22:03:28 GMT
+1 < x-cloud-trace-context: 1ec29126d99d2287ca4b17a0d9969dec
+1 < date: Fri, 20 Feb 2026 22:18:02 GMT
 1 < server: Google Frontend
 1 < Content-Length: 50
 {
@@ -289,23 +337,23 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 1.7026
 
 ---------------------------------------------------------
 feature: classpath:api/users/02_registrar_usuario.feature
-scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
+scenarios:  4 | passed:  4 | failed:  0 | time: 3.5667
 ---------------------------------------------------------
 
-17:03:28.988 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 5 (0 remaining) classpath:api/users/02_registrar_usuario.feature
-17:03:28.993 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:28.996 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('02_registrar_usuario.feature')
-17:03:29.009 [main] DEBUG com.intuit.karate - request:
+17:18:03.349 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 5 (0 remaining) classpath:api/users/02_registrar_usuario.feature
+17:18:03.352 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:18:03.352 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('02_registrar_usuario.feature')
+17:18:03.366 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
-1 > Content-Length: 98
+1 > Content-Length: 97
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 12450","email":"user87075@test.com","password":"$5zv80)#t$","administrador":"false"}
+{"nome":"User 91033","email":"user48394@test.com","password":"16AE1ZKgYC","administrador":"true"}
 
-17:03:29.621 [main] DEBUG com.intuit.karate - response time in milliseconds: 608
+17:18:03.906 [main] DEBUG com.intuit.karate - response time in milliseconds: 540
 1 < 201
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -315,27 +363,27 @@ scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 278b9f553a32e176c27f8d3e72f47d3c
-1 < date: Fri, 20 Feb 2026 22:03:29 GMT
+1 < x-cloud-trace-context: c3d85145e7d77c39af951dd7f9b21b50
+1 < date: Fri, 20 Feb 2026 22:18:03 GMT
 1 < server: Google Frontend
 1 < Content-Length: 82
 {
     "message": "Cadastro realizado com sucesso",
-    "_id": "KvUBQFtEAdieWTZo"
+    "_id": "gMr2wPffwtXSsZI9"
 }
 
-17:03:29.641 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
-17:03:29.646 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
-17:03:29.647 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
-17:03:29.647 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
-17:03:29.649 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
-17:03:29.650 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
+17:18:03.928 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
+17:18:03.928 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
+17:18:03.928 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
+17:18:03.928 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
+17:18:03.928 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
+17:18:03.928 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
   "nome": "#(nombre)",
   "email": "",
   "password": "#(password)",
   "administrador": "#(administrador)"
 }
-17:03:29.651 [main] DEBUG com.intuit.karate - request:
+17:18:03.941 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 80
@@ -343,9 +391,9 @@ scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 90413","email":"","password":"dsK9Knno*#","administrador":"false"}
+{"nome":"User 76927","email":"","password":"9HiwEHNTZ5","administrador":"false"}
 
-17:03:30.337 [main] DEBUG com.intuit.karate - response time in milliseconds: 683
+17:18:05.273 [main] DEBUG com.intuit.karate - response time in milliseconds: 1332
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -355,26 +403,26 @@ scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 5bca6ef9a85bbdf8bb3957e370fc10ce
-1 < date: Fri, 20 Feb 2026 22:03:30 GMT
+1 < x-cloud-trace-context: 80d664db253af5728d694ade2389a4d1
+1 < date: Fri, 20 Feb 2026 22:18:05 GMT
 1 < server: Google Frontend
 1 < Content-Length: 50
 {
     "email": "email não pode ficar em branco"
 }
 
-17:03:30.344 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
-17:03:30.345 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
-17:03:30.346 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
-17:03:30.347 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
-17:03:30.348 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
-17:03:30.348 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
+17:18:05.297 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
+17:18:05.297 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
+17:18:05.297 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
+17:18:05.297 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
+17:18:05.301 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
+17:18:05.301 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
   "nome": "",
   "email": "#(email)",
   "password": "#(password)",
   "administrador": "#(administrador)"
 }
-17:03:30.349 [main] DEBUG com.intuit.karate - request:
+17:18:05.301 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 88
@@ -382,9 +430,9 @@ scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"","email":"user85278@test.com","password":"BV6(X1f1$I","administrador":"false"}
+{"nome":"","email":"user81338@test.com","password":"xyMAVq%GoA","administrador":"false"}
 
-17:03:30.907 [main] DEBUG com.intuit.karate - response time in milliseconds: 555
+17:18:05.851 [main] DEBUG com.intuit.karate - response time in milliseconds: 550
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -394,36 +442,36 @@ scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 5dc2f4def182603cd8c7432be2a8d077
-1 < date: Fri, 20 Feb 2026 22:03:30 GMT
+1 < x-cloud-trace-context: 5fb9330e6240b7bc388d3f7c800e308d
+1 < date: Fri, 20 Feb 2026 22:18:05 GMT
 1 < server: Google Frontend
 1 < Content-Length: 48
 {
     "nome": "nome não pode ficar em branco"
 }
 
-17:03:30.925 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
-17:03:30.927 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
-17:03:30.928 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
-17:03:30.928 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
-17:03:30.930 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
-17:03:30.931 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
+17:18:05.861 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
+17:18:05.861 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
+17:18:05.861 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
+17:18:05.861 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
+17:18:05.877 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
+17:18:05.877 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
   "nome": "#(nombre)",
   "email": "User2123.com",
   "password": "#(password)",
   "administrador": "#(administrador)"
 }
-17:03:30.935 [main] DEBUG com.intuit.karate - request:
+17:18:05.877 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
-1 > Content-Length: 92
+1 > Content-Length: 91
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 38304","email":"User2123.com","password":"7*X@ZvGq&1","administrador":"false"}
+{"nome":"User 84040","email":"User2123.com","password":"7zCkM44P9v","administrador":"true"}
 
-17:03:31.566 [main] DEBUG com.intuit.karate - response time in milliseconds: 626
+17:18:06.466 [main] DEBUG com.intuit.karate - response time in milliseconds: 589
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -433,25 +481,25 @@ scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 43c97c7db5e1e822fa155c63ab3f4184
-1 < date: Fri, 20 Feb 2026 22:03:31 GMT
+1 < x-cloud-trace-context: 2f46bfecd6c2beb7aab1fa7cf44e7015
+1 < date: Fri, 20 Feb 2026 22:18:06 GMT
 1 < server: Google Frontend
 1 < Content-Length: 50
 {
     "email": "email deve ser um email válido"
 }
 
-17:03:31.568 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('02_registrar_usuario.feature')
-17:03:31.588 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'UserCreated' with new value: karate.get('UserCreated')
-17:03:31.601 [main] DEBUG com.intuit.karate - request:
-1 > GET https://serverest.dev/usuarios/KvUBQFtEAdieWTZo
+17:18:06.473 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('02_registrar_usuario.feature')
+17:18:06.480 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'UserCreated' with new value: karate.get('UserCreated')
+17:18:06.486 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios/gMr2wPffwtXSsZI9
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
 
 
-17:03:32.171 [main] DEBUG com.intuit.karate - response time in milliseconds: 570
+17:18:07.080 [main] DEBUG com.intuit.karate - response time in milliseconds: 594
 1 < 200
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -461,21 +509,21 @@ scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 0f9036a71864c470f33c1fb039f966d6
-1 < date: Fri, 20 Feb 2026 22:03:32 GMT
+1 < x-cloud-trace-context: e85f943e934eaa25b67cad637abaf10c
+1 < date: Fri, 20 Feb 2026 22:18:06 GMT
 1 < server: Google Frontend
-1 < Content-Length: 154
+1 < Content-Length: 153
 {
-    "nome": "User 12450",
-    "email": "user87075@test.com",
-    "password": "$5zv80)#t$",
-    "administrador": "false",
-    "_id": "KvUBQFtEAdieWTZo"
+    "nome": "User 91033",
+    "email": "user48394@test.com",
+    "password": "16AE1ZKgYC",
+    "administrador": "true",
+    "_id": "gMr2wPffwtXSsZI9"
 }
 
-17:03:32.194 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:32.205 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'UserCreated' with new value: karate.get('UserCreated')
-17:03:32.209 [main] DEBUG com.intuit.karate - request:
+17:18:07.085 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:18:07.091 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'UserCreated' with new value: karate.get('UserCreated')
+17:18:07.094 [main] DEBUG com.intuit.karate - request:
 1 > GET https://serverest.dev/usuarios/usuarioinexisten
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
@@ -483,7 +531,7 @@ scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
 1 > Accept-Encoding: gzip,deflate
 
 
-17:03:32.795 [main] DEBUG com.intuit.karate - response time in milliseconds: 569
+17:18:07.902 [main] DEBUG com.intuit.karate - response time in milliseconds: 808
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -493,8 +541,8 @@ scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: ce46460268e3fed0dd9a639c4b0a60b4
-1 < date: Fri, 20 Feb 2026 22:03:32 GMT
+1 < x-cloud-trace-context: 72ae2b56ec61a6e36853217aff83bbf2
+1 < date: Fri, 20 Feb 2026 22:18:07 GMT
 1 < server: Google Frontend
 1 < Content-Length: 45
 {
@@ -503,13 +551,13 @@ scenarios:  4 | passed:  4 | failed:  0 | time: 2.4907
 
 ---------------------------------------------------------
 feature: classpath:api/users/03_buscar_usuario_por_id.feature
-scenarios:  2 | passed:  2 | failed:  0 | time: 3.7980
+scenarios:  2 | passed:  2 | failed:  0 | time: 4.5487
 ---------------------------------------------------------
 
-17:03:33.027 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 3 of 5 (0 remaining) classpath:api/users/03_buscar_usuario_por_id.feature
-17:03:33.034 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:33.037 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('02_registrar_usuario.feature')
-17:03:33.052 [main] DEBUG com.intuit.karate - request:
+17:18:08.168 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 3 of 5 (0 remaining) classpath:api/users/03_buscar_usuario_por_id.feature
+17:18:08.175 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:18:08.177 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('02_registrar_usuario.feature')
+17:18:08.194 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 98
@@ -517,9 +565,9 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 3.7980
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 63993","email":"user11373@test.com","password":"NvTA9)RZUP","administrador":"false"}
+{"nome":"User 60920","email":"user42523@test.com","password":"a)QWc)8I1Z","administrador":"false"}
 
-17:03:33.715 [main] DEBUG com.intuit.karate - response time in milliseconds: 651
+17:18:08.791 [main] DEBUG com.intuit.karate - response time in milliseconds: 597
 1 < 201
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -529,37 +577,37 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 3.7980
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 457cb7b0a42ba5af643b3e235fa50e74
-1 < date: Fri, 20 Feb 2026 22:03:33 GMT
+1 < x-cloud-trace-context: 3381b120ac5363333c4dc341d597b338;o=1
+1 < date: Fri, 20 Feb 2026 22:18:08 GMT
 1 < server: Google Frontend
 1 < Content-Length: 82
 {
     "message": "Cadastro realizado com sucesso",
-    "_id": "U92KuwBcrvBDYRhh"
+    "_id": "WwSIOU8xb9RmwuWm"
 }
 
-17:03:33.730 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
-17:03:33.733 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
-17:03:33.734 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
-17:03:33.735 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
-17:03:33.737 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
-17:03:33.738 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
+17:18:08.803 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
+17:18:08.811 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
+17:18:08.814 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
+17:18:08.814 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
+17:18:08.814 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
+17:18:08.814 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
   "nome": "#(nombre)",
   "email": "",
   "password": "#(password)",
   "administrador": "#(administrador)"
 }
-17:03:33.740 [main] DEBUG com.intuit.karate - request:
+17:18:08.819 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
-1 > Content-Length: 79
+1 > Content-Length: 78
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 58837","email":"","password":"u2pXfupotb","administrador":"true"}
+{"nome":"User 7660","email":"","password":"LaWcySm4Y7","administrador":"true"}
 
-17:03:34.329 [main] DEBUG com.intuit.karate - response time in milliseconds: 585
+17:18:09.341 [main] DEBUG com.intuit.karate - response time in milliseconds: 510
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -569,36 +617,36 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 3.7980
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: b54acba5a9fb7b92b2855650010bd60e
-1 < date: Fri, 20 Feb 2026 22:03:34 GMT
+1 < x-cloud-trace-context: ff5e8d81be1d653c06e42e14d32c716f
+1 < date: Fri, 20 Feb 2026 22:18:09 GMT
 1 < server: Google Frontend
 1 < Content-Length: 50
 {
     "email": "email não pode ficar em branco"
 }
 
-17:03:34.344 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
-17:03:34.346 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
-17:03:34.348 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
-17:03:34.348 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
-17:03:34.350 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
-17:03:34.350 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
+17:18:09.355 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
+17:18:09.357 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
+17:18:09.359 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
+17:18:09.361 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
+17:18:09.363 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
+17:18:09.363 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
   "nome": "",
   "email": "#(email)",
   "password": "#(password)",
   "administrador": "#(administrador)"
 }
-17:03:34.352 [main] DEBUG com.intuit.karate - request:
+17:18:09.365 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
-1 > Content-Length: 87
+1 > Content-Length: 88
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"","email":"user5673@test.com","password":"gaqU6T5y7k","administrador":"false"}
+{"nome":"","email":"user89640@test.com","password":"cNO%nOl)u%","administrador":"false"}
 
-17:03:34.930 [main] DEBUG com.intuit.karate - response time in milliseconds: 578
+17:18:09.946 [main] DEBUG com.intuit.karate - response time in milliseconds: 581
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -608,36 +656,36 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 3.7980
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 5dcd858255dcf8ed6fca44054713be71;o=1
-1 < date: Fri, 20 Feb 2026 22:03:34 GMT
+1 < x-cloud-trace-context: 87b8494d083d1320b60e5c3ec1ba927b
+1 < date: Fri, 20 Feb 2026 22:18:09 GMT
 1 < server: Google Frontend
 1 < Content-Length: 48
 {
     "nome": "nome não pode ficar em branco"
 }
 
-17:03:34.940 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
-17:03:34.940 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
-17:03:34.940 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
-17:03:34.940 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
-17:03:34.944 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
-17:03:34.944 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
+17:18:09.962 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
+17:18:09.962 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
+17:18:09.962 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
+17:18:09.962 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
+17:18:09.962 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
+17:18:09.962 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
   "nome": "#(nombre)",
   "email": "User2123.com",
   "password": "#(password)",
   "administrador": "#(administrador)"
 }
-17:03:34.944 [main] DEBUG com.intuit.karate - request:
+17:18:09.962 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
-1 > Content-Length: 90
+1 > Content-Length: 91
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 2577","email":"User2123.com","password":"o%178a4HlO","administrador":"true"}
+{"nome":"User 1972","email":"User2123.com","password":"tL^wACgMWb","administrador":"false"}
 
-17:03:35.560 [main] DEBUG com.intuit.karate - response time in milliseconds: 611
+17:18:10.566 [main] DEBUG com.intuit.karate - response time in milliseconds: 597
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -647,37 +695,37 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 3.7980
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 8bc5485d7cee3a1017998c71b2f3b4e5
-1 < date: Fri, 20 Feb 2026 22:03:35 GMT
+1 < x-cloud-trace-context: 7f76ea1dee31403d0d37d4530da910e9
+1 < date: Fri, 20 Feb 2026 22:18:10 GMT
 1 < server: Google Frontend
 1 < Content-Length: 50
 {
     "email": "email deve ser um email válido"
 }
 
-17:03:35.564 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('02_registrar_usuario.feature')
-17:03:35.574 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
-17:03:35.576 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
-17:03:35.578 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
-17:03:35.578 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
-17:03:35.578 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
-17:03:35.578 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
+17:18:10.570 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('02_registrar_usuario.feature')
+17:18:10.581 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
+17:18:10.583 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
+17:18:10.585 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
+17:18:10.587 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
+17:18:10.589 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
+17:18:10.591 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
   "nome": "#(nombre)",
   "email": "#(email)",
   "password": "#(password)",
   "administrador": "#(administrador)"
 }
-17:03:35.578 [main] DEBUG com.intuit.karate - request:
-1 > PUT https://serverest.dev/usuarios/U92KuwBcrvBDYRhh
+17:18:10.591 [main] DEBUG com.intuit.karate - request:
+1 > PUT https://serverest.dev/usuarios/WwSIOU8xb9RmwuWm
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 97
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 35088","email":"user27024@test.com","password":"@(ziDe(&6n","administrador":"true"}
+{"nome":"User 66461","email":"user70201@test.com","password":"7#Q3m&p2Uo","administrador":"true"}
 
-17:03:36.162 [main] DEBUG com.intuit.karate - response time in milliseconds: 584
+17:18:11.180 [main] DEBUG com.intuit.karate - response time in milliseconds: 573
 1 < 200
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -687,8 +735,8 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 3.7980
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 38d0c20df386a46b5295a2bc709fa6ca
-1 < date: Fri, 20 Feb 2026 22:03:35 GMT
+1 < x-cloud-trace-context: bce0a0b8ca6fd05e7a8906a99bb85243
+1 < date: Fri, 20 Feb 2026 22:18:11 GMT
 1 < server: Google Frontend
 1 < Content-Length: 50
 {
@@ -697,23 +745,23 @@ scenarios:  2 | passed:  2 | failed:  0 | time: 3.7980
 
 ---------------------------------------------------------
 feature: classpath:api/users/04_actualizar_usuario.feature
-scenarios:  1 | passed:  1 | failed:  0 | time: 3.1403
+scenarios:  1 | passed:  1 | failed:  0 | time: 3.0060
 ---------------------------------------------------------
 
-17:03:36.324 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 4 of 5 (0 remaining) classpath:api/users/04_actualizar_usuario.feature
-17:03:36.330 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:36.332 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('02_registrar_usuario.feature')
-17:03:36.339 [main] DEBUG com.intuit.karate - request:
+17:18:11.317 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 4 of 5 (0 remaining) classpath:api/users/04_actualizar_usuario.feature
+17:18:11.324 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:18:11.328 [main] INFO  com.intuit.karate - >> lock acquired, begin callonce: read('02_registrar_usuario.feature')
+17:18:11.341 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
-1 > Content-Length: 97
+1 > Content-Length: 98
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 48636","email":"user13647@test.com","password":"w4a8FbLUcr","administrador":"true"}
+{"nome":"User 67471","email":"user42625@test.com","password":"N4y!Mf^mwW","administrador":"false"}
 
-17:03:36.986 [main] DEBUG com.intuit.karate - response time in milliseconds: 647
+17:18:11.990 [main] DEBUG com.intuit.karate - response time in milliseconds: 649
 1 < 201
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -723,27 +771,27 @@ scenarios:  1 | passed:  1 | failed:  0 | time: 3.1403
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 49dacced76eb22882d397ab73838a2f1
-1 < date: Fri, 20 Feb 2026 22:03:36 GMT
+1 < x-cloud-trace-context: 49aebb16aa101ba491e26dabdb081ea8
+1 < date: Fri, 20 Feb 2026 22:18:11 GMT
 1 < server: Google Frontend
 1 < Content-Length: 82
 {
     "message": "Cadastro realizado com sucesso",
-    "_id": "nnWq2p2S2ecQDvnT"
+    "_id": "KdkqLP96YKAIvPb7"
 }
 
-17:03:36.993 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
-17:03:36.993 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
-17:03:36.993 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
-17:03:36.993 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
-17:03:36.993 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
-17:03:36.993 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
+17:18:12.006 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
+17:18:12.016 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
+17:18:12.016 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
+17:18:12.016 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
+17:18:12.021 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
+17:18:12.022 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
   "nome": "#(nombre)",
   "email": "",
   "password": "#(password)",
   "administrador": "#(administrador)"
 }
-17:03:36.993 [main] DEBUG com.intuit.karate - request:
+17:18:12.022 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 79
@@ -751,9 +799,9 @@ scenarios:  1 | passed:  1 | failed:  0 | time: 3.1403
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 94078","email":"","password":"vKXjmdPwOk","administrador":"true"}
+{"nome":"User 61791","email":"","password":"lbwP$PuO)$","administrador":"true"}
 
-17:03:37.609 [main] DEBUG com.intuit.karate - response time in milliseconds: 616
+17:18:12.610 [main] DEBUG com.intuit.karate - response time in milliseconds: 588
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -763,36 +811,36 @@ scenarios:  1 | passed:  1 | failed:  0 | time: 3.1403
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 8c351cc603b8e217d29adba1cc97da5e
-1 < date: Fri, 20 Feb 2026 22:03:37 GMT
+1 < x-cloud-trace-context: 41ee14030b364a1947635c1b1e025bdd
+1 < date: Fri, 20 Feb 2026 22:18:12 GMT
 1 < server: Google Frontend
 1 < Content-Length: 50
 {
     "email": "email não pode ficar em branco"
 }
 
-17:03:37.613 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
-17:03:37.613 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
-17:03:37.613 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
-17:03:37.613 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
-17:03:37.613 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
-17:03:37.630 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
+17:18:12.623 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
+17:18:12.629 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
+17:18:12.631 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
+17:18:12.631 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
+17:18:12.631 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
+17:18:12.635 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
   "nome": "",
   "email": "#(email)",
   "password": "#(password)",
   "administrador": "#(administrador)"
 }
-17:03:37.634 [main] DEBUG com.intuit.karate - request:
+17:18:12.637 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
-1 > Content-Length: 88
+1 > Content-Length: 87
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"","email":"user18241@test.com","password":"OItakzO^%q","administrador":"false"}
+{"nome":"","email":"user13530@test.com","password":"$0F15!cvaL","administrador":"true"}
 
-17:03:38.160 [main] DEBUG com.intuit.karate - response time in milliseconds: 520
+17:18:13.214 [main] DEBUG com.intuit.karate - response time in milliseconds: 577
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -802,26 +850,26 @@ scenarios:  1 | passed:  1 | failed:  0 | time: 3.1403
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 84b0cd48c6944cfe2a8c4080c32c918e
-1 < date: Fri, 20 Feb 2026 22:03:38 GMT
+1 < x-cloud-trace-context: abe6f40146a47d19eae041b87840651a
+1 < date: Fri, 20 Feb 2026 22:18:13 GMT
 1 < server: Google Frontend
 1 < Content-Length: 48
 {
     "nome": "nome não pode ficar em branco"
 }
 
-17:03:38.160 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
-17:03:38.160 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
-17:03:38.160 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
-17:03:38.176 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
-17:03:38.176 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
-17:03:38.176 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
+17:18:13.229 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'helper' with new value: call read('classpath:api/helpers/data_generator.js')
+17:18:13.229 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'nombre' with new value: helper.randomName()
+17:18:13.229 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'email' with new value: helper.randomEmail()
+17:18:13.230 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'password' with new value: helper.randomPassword()
+17:18:13.230 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'administrador' with new value: helper.randomAdministrador()
+17:18:13.230 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'body' with new value: {
   "nome": "#(nombre)",
   "email": "User2123.com",
   "password": "#(password)",
   "administrador": "#(administrador)"
 }
-17:03:38.176 [main] DEBUG com.intuit.karate - request:
+17:18:13.230 [main] DEBUG com.intuit.karate - request:
 1 > POST https://serverest.dev/usuarios
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 92
@@ -829,9 +877,9 @@ scenarios:  1 | passed:  1 | failed:  0 | time: 3.1403
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
-{"nome":"User 42408","email":"User2123.com","password":"p@^2SXDCy$","administrador":"false"}
+{"nome":"User 63306","email":"User2123.com","password":"RzscntRoXn","administrador":"false"}
 
-17:03:38.726 [main] DEBUG com.intuit.karate - response time in milliseconds: 550
+17:18:13.841 [main] DEBUG com.intuit.karate - response time in milliseconds: 599
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -841,24 +889,24 @@ scenarios:  1 | passed:  1 | failed:  0 | time: 3.1403
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 81262907edef9a6322debe13ac794ed4
-1 < date: Fri, 20 Feb 2026 22:03:38 GMT
+1 < x-cloud-trace-context: 858b242162b6605551bb67f0bf19e9de
+1 < date: Fri, 20 Feb 2026 22:18:13 GMT
 1 < server: Google Frontend
 1 < Content-Length: 50
 {
     "email": "email deve ser um email válido"
 }
 
-17:03:38.731 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('02_registrar_usuario.feature')
-17:03:38.735 [main] DEBUG com.intuit.karate - request:
-1 > DELETE https://serverest.dev/usuarios/nnWq2p2S2ecQDvnT
+17:18:13.845 [main] INFO  com.intuit.karate - << lock released, cached callonce: read('02_registrar_usuario.feature')
+17:18:13.850 [main] DEBUG com.intuit.karate - request:
+1 > DELETE https://serverest.dev/usuarios/KdkqLP96YKAIvPb7
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
 
 
-17:03:40.266 [main] DEBUG com.intuit.karate - response time in milliseconds: 1531
+17:18:14.442 [main] DEBUG com.intuit.karate - response time in milliseconds: 592
 1 < 200
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -868,24 +916,24 @@ scenarios:  1 | passed:  1 | failed:  0 | time: 3.1403
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: 58a3a5234e0442809572ee7822c93557
-1 < date: Fri, 20 Feb 2026 22:03:40 GMT
+1 < x-cloud-trace-context: ae3f34cd9b07ddfd6f267547e965b9a3
+1 < date: Fri, 20 Feb 2026 22:18:14 GMT
 1 < server: Google Frontend
 1 < Content-Length: 51
 {
     "message": "Registro excluído com sucesso"
 }
 
-17:03:40.274 [main] INFO  com.intuit.karate - karate.env system property was: null 
-17:03:40.281 [main] DEBUG com.intuit.karate - request:
-1 > GET https://serverest.dev/usuarios/nnWq2p2S2ecQDvnT
+17:18:14.460 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:18:14.477 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios/KdkqLP96YKAIvPb7
 1 > Host: serverest.dev
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 > Accept-Encoding: gzip,deflate
 
 
-17:03:40.882 [main] DEBUG com.intuit.karate - response time in milliseconds: 592
+17:18:15.068 [main] DEBUG com.intuit.karate - response time in milliseconds: 591
 1 < 400
 1 < access-control-allow-origin: *
 1 < x-dns-prefetch-control: off
@@ -895,8 +943,8 @@ scenarios:  1 | passed:  1 | failed:  0 | time: 3.1403
 1 < x-content-type-options: nosniff
 1 < x-xss-protection: 1; mode=block
 1 < content-type: application/json; charset=utf-8
-1 < x-cloud-trace-context: d250e60337903f9a8f6e640bba735794
-1 < date: Fri, 20 Feb 2026 22:03:40 GMT
+1 < x-cloud-trace-context: b8a18a3cf2f8ccba8220168c40cdd91b
+1 < date: Fri, 20 Feb 2026 22:18:14 GMT
 1 < server: Google Frontend
 1 < Content-Length: 45
 {
@@ -905,15 +953,15 @@ scenarios:  1 | passed:  1 | failed:  0 | time: 3.1403
 
 ---------------------------------------------------------
 feature: classpath:api/users/05_eliminar_usuario.feature
-scenarios:  2 | passed:  2 | failed:  0 | time: 4.5507
+scenarios:  2 | passed:  2 | failed:  0 | time: 3.7380
 ---------------------------------------------------------
 
-17:03:41.039 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 5 of 5 (0 remaining) classpath:api/users/05_eliminar_usuario.feature
-17:03:41.040 [main] DEBUG com.intuit.karate.Suite - waiting for 5 features to complete
+17:18:15.189 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 5 of 5 (0 remaining) classpath:api/users/05_eliminar_usuario.feature
+17:18:15.191 [main] DEBUG com.intuit.karate.Suite - waiting for 5 features to complete
 Karate version: 1.4.1
 ======================================================
-elapsed:  18.63 | threads:    1 | thread time: 15.68 
-features:     5 | skipped:    0 | efficiency: 0.84
+elapsed:  19.51 | threads:    1 | thread time: 16.59 
+features:     5 | skipped:    0 | efficiency: 0.85
 scenarios:   11 | passed:    11 | failed: 0
 ======================================================
 
